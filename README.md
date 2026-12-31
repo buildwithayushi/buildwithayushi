@@ -91,13 +91,7 @@
 <table>
   <tr>
     <td align="center" width="50%" valign="top">
-      <a href="https://punah.buildwithayushi.workers.dev/">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/punah-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/punah-light.svg" />
-          <img alt="Punah — IIT BHU student-only second-hand marketplace (TypeScript, Live)" src="./assets/projects/punah-dark.svg" width="100%" />
-        </picture>
-      </a>
+      <a href="https://punah.buildwithayushi.workers.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/punah-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/projects/punah-light.svg" /><img alt="Punah — IIT BHU student-only second-hand marketplace (TypeScript, Live)" src="./assets/projects/punah-dark.svg" width="100%" /></picture></a>
       <p align="left">
         Student-only second-hand marketplace built for IIT (BHU), Varanasi — list, browse, reserve hostel essentials &amp; post buyer requests.
       </p>
@@ -107,13 +101,7 @@
       </p>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://cutout-ai.vercel.app/">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/cutoutai-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/cutoutai-light.svg" />
-          <img alt="cutout.ai — AI background remover web app (TypeScript, Live)" src="./assets/projects/cutoutai-dark.svg" width="100%" />
-        </picture>
-      </a>
+      <a href="https://cutout-ai.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/cutoutai-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/projects/cutoutai-light.svg" /><img alt="cutout.ai — AI background remover web app (TypeScript, Live)" src="./assets/projects/cutoutai-dark.svg" width="100%" /></picture></a>
       <p align="left">
         AI background remover web app built with TypeScript and deployed on Vercel.
       </p>
@@ -125,13 +113,7 @@
   </tr>
   <tr>
     <td align="center" width="50%" valign="top">
-      <a href="https://mytnrafunctionalallshoping.netlify.app/">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/myntra-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/myntra-light.svg" />
-          <img alt="Myntra Clone — Functional shopping web app (JavaScript, Live)" src="./assets/projects/myntra-dark.svg" width="100%" />
-        </picture>
-      </a>
+      <a href="https://mytnrafunctionalallshoping.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/myntra-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/projects/myntra-light.svg" /><img alt="Myntra Clone — Functional shopping web app (JavaScript, Live)" src="./assets/projects/myntra-dark.svg" width="100%" /></picture></a>
       <p align="left">
         Functional Myntra e-commerce clone built with JavaScript and deployed on Netlify.
       </p>
@@ -141,13 +123,7 @@
       </p>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://6936c948b32d40831106177e--spotifyenjoythemusic.netlify.app/">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/spotify-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/spotify-light.svg" />
-          <img alt="Spotify Clone — Music player UI without JavaScript (CSS, Live)" src="./assets/projects/spotify-dark.svg" width="100%" />
-        </picture>
-      </a>
+      <a href="https://6936c948b32d40831106177e--spotifyenjoythemusic.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/spotify-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/projects/spotify-light.svg" /><img alt="Spotify Clone — Music player UI without JavaScript (CSS, Live)" src="./assets/projects/spotify-dark.svg" width="100%" /></picture></a>
       <p align="left">
         Spotify UI clone built with pure HTML &amp; CSS (no JavaScript) and deployed on Netlify.
       </p>
@@ -172,9 +148,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=buildwithayushi&hide_border=true&background=0E1117&ring=FF7A2F&fire=FFB347&currStreakLabel=2DD4BF&sideLabels=9BA3B4&currStreakNum=F4EFEA&sideNums=F4EFEA&dates=9BA3B4" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=buildwithayushi&hide_border=true&background=FFFFFF&ring=D9531E&fire=E88B1F&currStreakLabel=0D9488&sideLabels=5B5E6B&currStreakNum=1E1B24&sideNums=1E1B24&dates=5B5E6B" />
-    <img alt="Ayushi's GitHub Streak Stats" src="https://streak-stats.demolab.com?user=buildwithayushi&hide_border=true&background=0E1117&ring=FF7A2F&fire=FFB347&currStreakLabel=2DD4BF&sideLabels=9BA3B4&currStreakNum=F4EFEA&sideNums=F4EFEA&dates=9BA3B4" height="170" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=buildwithayushi&hide_border=true&timezone=Asia%2FKolkata&background=0E1117&ring=FF7A2F&fire=FFB347&currStreakLabel=2DD4BF&sideLabels=9BA3B4&currStreakNum=F4EFEA&sideNums=F4EFEA&dates=9BA3B4" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=buildwithayushi&hide_border=true&timezone=Asia%2FKolkata&background=FFFFFF&ring=D9531E&fire=E88B1F&currStreakLabel=0D9488&sideLabels=5B5E6B&currStreakNum=1E1B24&sideNums=1E1B24&dates=5B5E6B" />
+    <img alt="Ayushi's GitHub Streak Stats" src="https://streak-stats.demolab.com?user=buildwithayushi&hide_border=true&timezone=Asia%2FKolkata&background=0E1117&ring=FF7A2F&fire=FFB347&currStreakLabel=2DD4BF&sideLabels=9BA3B4&currStreakNum=F4EFEA&sideNums=F4EFEA&dates=9BA3B4" height="170" />
   </picture>
 </p>
 
@@ -198,45 +174,11 @@
 <h2>&#128640; Let&#39;s Connect</h2>
 
 <p align="center">
-  <a href="mailto:aayushitiwari0503@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/connect-email-light.svg" />
-      <img alt="Email Ayushi" src="./assets/connect-email-dark.svg" width="152" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/ayushi-tiwari-928572370">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-linkedin-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/connect-linkedin-light.svg" />
-      <img alt="LinkedIn" src="./assets/connect-linkedin-dark.svg" width="152" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://x.com/AyushiTiwari359">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-x-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/connect-x-light.svg" />
-      <img alt="X / Twitter" src="./assets/connect-x-dark.svg" width="152" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/slayushii_359/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-instagram-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/connect-instagram-light.svg" />
-      <img alt="Instagram" src="./assets/connect-instagram-dark.svg" width="152" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://discord.com/users/ayushi359_20522">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-discord-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/connect-discord-light.svg" />
-      <img alt="Discord" src="./assets/connect-discord-dark.svg" width="152" />
-    </picture>
-  </a>
+  <a href="mailto:aayushitiwari0503@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/connect-email-light.svg" /><img alt="Email Ayushi" src="./assets/connect-email-dark.svg" width="152" /></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/ayushi-tiwari-928572370"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/connect-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/connect-linkedin-dark.svg" width="152" /></picture></a>&nbsp;
+  <a href="https://x.com/AyushiTiwari359"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/connect-x-light.svg" /><img alt="X / Twitter" src="./assets/connect-x-dark.svg" width="152" /></picture></a>&nbsp;
+  <a href="https://www.instagram.com/slayushii_359/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-instagram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/connect-instagram-light.svg" /><img alt="Instagram" src="./assets/connect-instagram-dark.svg" width="152" /></picture></a>&nbsp;
+  <a href="https://discord.com/users/ayushi359_20522"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-discord-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/connect-discord-light.svg" /><img alt="Discord" src="./assets/connect-discord-dark.svg" width="152" /></picture></a>
 </p>
 
 <br/>
