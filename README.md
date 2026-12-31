@@ -91,66 +91,69 @@
 <table>
   <tr>
     <td align="center" width="50%" valign="top">
-      <a href="https://github.com/buildwithayushi/Punah">
+      <a href="https://punah.buildwithayushi.workers.dev/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/punah-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/punah-light.svg" />
-          <img alt="Punah — IIT BHU student-only second-hand marketplace (TypeScript)" src="./assets/projects/punah-dark.svg" width="100%" />
+          <img alt="Punah — IIT BHU student-only second-hand marketplace (TypeScript, Live)" src="./assets/projects/punah-dark.svg" width="100%" />
         </picture>
       </a>
       <p align="left">
         Student-only second-hand marketplace built for IIT (BHU), Varanasi — list, browse, reserve hostel essentials &amp; post buyer requests.
       </p>
       <p align="left">
-        <a href="https://github.com/buildwithayushi/Punah"><b>View Repo &#8594;</b></a>
+        <a href="https://github.com/buildwithayushi/Punah"><b>View Repo &#8594;</b></a> &nbsp;&#183;&nbsp;
+        <a href="https://punah.buildwithayushi.workers.dev/"><b>Live Demo &#8599;</b></a>
       </p>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://github.com/buildwithayushi/FollowThrough">
+      <a href="https://cutout-ai.vercel.app/">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/followthrough-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/followthrough-light.svg" />
-          <img alt="FollowThrough — Internship application tracker (JavaScript)" src="./assets/projects/followthrough-dark.svg" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/cutoutai-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/cutoutai-light.svg" />
+          <img alt="cutout.ai — AI background remover web app (TypeScript, Live)" src="./assets/projects/cutoutai-dark.svg" width="100%" />
         </picture>
       </a>
       <p align="left">
-        Internship-application tracker for students built with React, Express &amp; Supabase so no follow-up gets forgotten.
+        AI background remover web app built with TypeScript and deployed on Vercel.
       </p>
       <p align="left">
-        <a href="https://github.com/buildwithayushi/FollowThrough"><b>View Repo &#8594;</b></a>
+        <a href="https://github.com/buildwithayushi/cutout.ai"><b>View Repo &#8594;</b></a> &nbsp;&#183;&nbsp;
+        <a href="https://cutout-ai.vercel.app/"><b>Live Demo &#8599;</b></a>
       </p>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%" valign="top">
-      <a href="https://github.com/buildwithayushi/Scam-Shield">
+      <a href="https://mytnrafunctionalallshoping.netlify.app/">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/scamshield-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/scamshield-light.svg" />
-          <img alt="Scam-Shield — Scam message risk checker web app (HTML, Live Demo)" src="./assets/projects/scamshield-dark.svg" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/myntra-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/myntra-light.svg" />
+          <img alt="Myntra Clone — Functional shopping web app (JavaScript, Live)" src="./assets/projects/myntra-dark.svg" width="100%" />
         </picture>
       </a>
       <p align="left">
-        Checks suspicious SMS, WhatsApp, email &amp; call transcripts for scam risk with plain-language verdicts via an n8n workflow.
+        Functional Myntra e-commerce clone built with JavaScript and deployed on Netlify.
       </p>
       <p align="left">
-        <a href="https://github.com/buildwithayushi/Scam-Shield"><b>View Repo &#8594;</b></a> &nbsp;&#183;&nbsp;
-        <a href="https://scam-shield-psi-five.vercel.app"><b>Live Demo &#8599;</b></a>
+        <a href="https://github.com/buildwithayushi/Myntra-Functional-Clone"><b>View Repo &#8594;</b></a> &nbsp;&#183;&nbsp;
+        <a href="https://mytnrafunctionalallshoping.netlify.app/"><b>Live Demo &#8599;</b></a>
       </p>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://github.com/buildwithayushi/CycleSync">
+      <a href="https://6936c948b32d40831106177e--spotifyenjoythemusic.netlify.app/">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/cyclesync-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/cyclesync-light.svg" />
-          <img alt="CycleSync — AI menstrual cycle tracker web app (TypeScript)" src="./assets/projects/cyclesync-dark.svg" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/spotify-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/spotify-light.svg" />
+          <img alt="Spotify Clone — Music player UI without JavaScript (CSS, Live)" src="./assets/projects/spotify-dark.svg" width="100%" />
         </picture>
       </a>
       <p align="left">
-        AI menstrual cycle tracker web app featuring diet suggestions, symptom checks &amp; a supportive community space.
+        Spotify UI clone built with pure HTML &amp; CSS (no JavaScript) and deployed on Netlify.
       </p>
       <p align="left">
-        <a href="https://github.com/buildwithayushi/CycleSync"><b>View Repo &#8594;</b></a>
+        <a href="https://github.com/buildwithayushi/Spotify-Clone-without-JS"><b>View Repo &#8594;</b></a> &nbsp;&#183;&nbsp;
+        <a href="https://6936c948b32d40831106177e--spotifyenjoythemusic.netlify.app/"><b>Live Demo &#8599;</b></a>
       </p>
     </td>
   </tr>
@@ -168,12 +171,6 @@
 <h2>&#128293; Stats &amp; Activity</h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=buildwithayushi&show_icons=true&hide_border=true&bg_color=0E1117&title_color=FF7A2F&icon_color=2DD4BF&text_color=F4EFEA&ring_color=FFB347" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=buildwithayushi&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=D9531E&icon_color=0D9488&text_color=1E1B24&ring_color=E88B1F" />
-    <img alt="Ayushi's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=buildwithayushi&show_icons=true&hide_border=true&bg_color=0E1117&title_color=FF7A2F&icon_color=2DD4BF&text_color=F4EFEA&ring_color=FFB347" height="170" />
-  </picture>
-  &nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=buildwithayushi&hide_border=true&background=0E1117&ring=FF7A2F&fire=FFB347&currStreakLabel=2DD4BF&sideLabels=9BA3B4&currStreakNum=F4EFEA&sideNums=F4EFEA&dates=9BA3B4" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=buildwithayushi&hide_border=true&background=FFFFFF&ring=D9531E&fire=E88B1F&currStreakLabel=0D9488&sideLabels=5B5E6B&currStreakNum=1E1B24&sideNums=1E1B24&dates=5B5E6B" />
@@ -225,7 +222,7 @@
     </picture>
   </a>
   &nbsp;
-  <a href="https://www.instagram.com/ayushitiwari_359">
+  <a href="https://www.instagram.com/slayushii_359/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-instagram-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/connect-instagram-light.svg" />

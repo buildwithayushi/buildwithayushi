@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 116" width="460" height="116" role="img" aria-label="Myntra Clone — SHOPPING WEB APP (JavaScript  ·  Live)">
+  <defs>
+    <style>
+      .bob { animation: bob 4.8s ease-in-out infinite; }
+      @keyframes bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      @media (prefers-reduced-motion: reduce) {  * { animation: none !important; transition: none !important; }}
+    </style>
+  </defs>
+  <rect x="6" y="7" width="448" height="104" rx="14" fill="#CCB8A8"/>
+  <rect x="2" y="2" width="448" height="104" rx="14" fill="#FFF8F2" stroke="#E2D6CC" stroke-width="1.2"/>
+  <rect x="2" y="20" width="5" height="68" rx="2.5" fill="#DB2777"/>
+  <text x="24" y="34" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" letter-spacing="1" fill="#DB2777">SHOPPING WEB APP</text>
+  <text x="24" y="64" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" fill="#1E1B24">Myntra Clone</text>
+  <rect x="24" y="74" width="156.8" height="21" rx="10.5" fill="rgba(219,39,119,0.09)" stroke="#DB2777" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="102.4" y="88.5" text-anchor="middle" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#DB2777">JavaScript  ·  Live</text>
+  <g class="bob"><path d="M381 44 C381 30 403 30 403 44" fill="none" stroke="#D9531E" stroke-width="2.6" stroke-linecap="round"/><polygon points="368,44 416,44 420,86 364,86" fill="#DB2777" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round"/><polygon points="416,44 420,86 406,86 406,44" fill="#9D174D" fill-opacity="0.65"/><circle cx="381" cy="49" r="2.2" fill="#FFFFFF" fill-opacity="0.85"/><circle cx="403" cy="49" r="2.2" fill="#FFFFFF" fill-opacity="0.85"/><text x="390" y="72" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="900" fill="#FFFFFF">M</text></g>
+</svg>
