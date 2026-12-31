@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 28" width="960" height="28" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="divL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2D6CC" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#D9531E" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="divR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#E2D6CC" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="60" y1="14" x2="454" y2="14" stroke="url(#divL)" stroke-width="1.4"/>
+  <line x1="506" y1="14" x2="900" y2="14" stroke="url(#divR)" stroke-width="1.4"/>
+  <polygon points="480,4 491,14 480,24 469,14" fill="#FFF8F2" stroke="#D9531E" stroke-width="1.5"/>
+  <circle cx="480" cy="14" r="3" fill="#0D9488"/>
+</svg>

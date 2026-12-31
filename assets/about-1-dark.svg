@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 156" width="460" height="156" role="img" aria-label="IIT BHU: Metallurgy Student — Pursuing B.Tech in Metallurgical Engineering at IIT BHU, Varanasi.">
+  <defs>
+    <radialGradient id="cGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .bob { animation: bob 4.6s ease-in-out infinite 0.00s; }
+      @keyframes bob {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-5px); }
+      }
+      @media (prefers-reduced-motion: reduce) {  * { animation: none !important; transition: none !important; }}
+    </style>
+  </defs>
+  <!-- 3D Extruded Bottom/Right Thickness -->
+  <rect x="10" y="12" width="444" height="138" rx="16" fill="rgba(0,0,0,0.48)"/>
+  <rect x="8" y="9" width="444" height="138" rx="16" fill="#0A0D12"/>
+  <!-- Main Elevated 3D Card Face -->
+  <rect x="2" y="2" width="444" height="138" rx="16" fill="#181C26" stroke="#2A3142" stroke-width="1.2"/>
+  <!-- Top Accent Edge -->
+  <rect x="22" y="2" width="84" height="4" rx="2" fill="#2DD4BF"/>
+  <!-- Soft Icon Halo -->
+  <circle cx="382" cy="78" r="52" fill="url(#cGlow)"/>
+  <!-- Tag Pill -->
+  <rect x="24" y="22" width="102" height="22" rx="11" fill="rgba(45,212,191,0.13)" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="75" y="37" text-anchor="middle" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#2DD4BF">01 / IIT BHU</text>
+  <!-- Text -->
+  <text x="24" y="74" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" fill="#F4EFEA">Metallurgy Student</text>
+  <text x="24" y="99" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#9BA3B4">Pursuing B.Tech in Metallurgical</text>
+  <text x="24" y="118" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#9BA3B4">Engineering at IIT BHU, Varanasi.</text>
+  <!-- Mini 3D Icon -->
+  <g class="bob"><polygon points="352.6,61 382,78 382,112 352.6,95" fill="#2DD4BF" fill-opacity="0.14"/><polygon points="411.4,61 382,78 382,112 411.4,95" fill="#2DD4BF" fill-opacity="0.09"/><polygon points="382,44 411.4,61 382,78 352.6,61" fill="#2DD4BF" fill-opacity="0.20"/><line x1="382" y1="78" x2="411.4" y2="95" stroke="#2DD4BF" stroke-width="1.15" stroke-opacity="0.35" stroke-dasharray="2.5 2.5"/><line x1="382" y1="78" x2="352.6" y2="95" stroke="#2DD4BF" stroke-width="1.15" stroke-opacity="0.35" stroke-dasharray="2.5 2.5"/><line x1="382" y1="78" x2="382" y2="44" stroke="#2DD4BF" stroke-width="1.15" stroke-opacity="0.35" stroke-dasharray="2.5 2.5"/><line x1="382" y1="44" x2="382" y2="112" stroke="#FF7A2F" stroke-width="0.88" stroke-opacity="0.28"/><line x1="411.4" y1="61" x2="352.6" y2="95" stroke="#FF7A2F" stroke-width="0.88" stroke-opacity="0.28"/><line x1="352.6" y1="61" x2="411.4" y2="95" stroke="#FF7A2F" stroke-width="0.88" stroke-opacity="0.28"/><line x1="382" y1="78" x2="382" y2="78" stroke="#FF7A2F" stroke-width="0.88" stroke-opacity="0.28"/><circle cx="382" cy="78" r="10.5" fill="#FF7A2F" fill-opacity="0.22"/><circle cx="382" cy="78" r="4.8" fill="#FF7A2F"/><line x1="382" y1="44" x2="411.4" y2="61" stroke="#2DD4BF" stroke-width="1.35" stroke-opacity="0.85" stroke-linecap="round"/><line x1="411.4" y1="61" x2="382" y2="78" stroke="#2DD4BF" stroke-width="1.35" stroke-opacity="0.85" stroke-linecap="round"/><line x1="382" y1="78" x2="352.6" y2="61" stroke="#2DD4BF" stroke-width="1.35" stroke-opacity="0.85" stroke-linecap="round"/><line x1="352.6" y1="61" x2="382" y2="44" stroke="#2DD4BF" stroke-width="1.35" stroke-opacity="0.85" stroke-linecap="round"/><line x1="352.6" y1="95" x2="382" y2="112" stroke="#2DD4BF" stroke-width="1.35" stroke-opacity="0.85" stroke-linecap="round"/><line x1="382" y1="112" x2="411.4" y2="95" stroke="#2DD4BF" stroke-width="1.35" stroke-opacity="0.85" stroke-linecap="round"/><line x1="352.6" y1="61" x2="352.6" y2="95" stroke="#2DD4BF" stroke-width="1.35" stroke-opacity="0.85" stroke-linecap="round"/><line x1="382" y1="78" x2="382" y2="112" stroke="#2DD4BF" stroke-width="1.35" stroke-opacity="0.85" stroke-linecap="round"/><line x1="411.4" y1="61" x2="411.4" y2="95" stroke="#2DD4BF" stroke-width="1.35" stroke-opacity="0.85" stroke-linecap="round"/><circle cx="382" cy="78" r="2.3" fill="#5EEAD4" fill-opacity="0.42"/><circle cx="382" cy="44" r="2.3" fill="#5EEAD4" fill-opacity="0.96"/><circle cx="352.6" cy="95" r="2.3" fill="#5EEAD4" fill-opacity="0.96"/><circle cx="352.6" cy="61" r="2.3" fill="#5EEAD4" fill-opacity="0.96"/><circle cx="411.4" cy="95" r="2.3" fill="#5EEAD4" fill-opacity="0.96"/><circle cx="411.4" cy="61" r="2.3" fill="#5EEAD4" fill-opacity="0.96"/><circle cx="382" cy="112" r="2.3" fill="#5EEAD4" fill-opacity="0.96"/><circle cx="382" cy="78" r="2.3" fill="#5EEAD4" fill-opacity="0.96"/></g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 156" width="460" height="156" role="img" aria-label="CRAFT: AI, Code &amp; Motion — Vibe coding, prompt engineering, new AI tools, animation &amp; UI/UX.">
+  <defs>
+    <radialGradient id="cGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFB347" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FFB347" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .bob { animation: bob 4.6s ease-in-out infinite 0.90s; }
+      @keyframes bob {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-5px); }
+      }
+      @media (prefers-reduced-motion: reduce) {  * { animation: none !important; transition: none !important; }}
+    </style>
+  </defs>
+  <!-- 3D Extruded Bottom/Right Thickness -->
+  <rect x="10" y="12" width="444" height="138" rx="16" fill="rgba(0,0,0,0.48)"/>
+  <rect x="8" y="9" width="444" height="138" rx="16" fill="#0A0D12"/>
+  <!-- Main Elevated 3D Card Face -->
+  <rect x="2" y="2" width="444" height="138" rx="16" fill="#181C26" stroke="#2A3142" stroke-width="1.2"/>
+  <!-- Top Accent Edge -->
+  <rect x="22" y="2" width="84" height="4" rx="2" fill="#FFB347"/>
+  <!-- Soft Icon Halo -->
+  <circle cx="382" cy="78" r="52" fill="url(#cGlow)"/>
+  <!-- Tag Pill -->
+  <rect x="24" y="22" width="102" height="22" rx="11" fill="rgba(255,122,47,0.14)" stroke="#FFB347" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="75" y="37" text-anchor="middle" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#FFB347">03 / CRAFT</text>
+  <!-- Text -->
+  <text x="24" y="74" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" fill="#F4EFEA">AI, Code &amp; Motion</text>
+  <text x="24" y="99" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#9BA3B4">Vibe coding, prompt engineering,</text>
+  <text x="24" y="118" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#9BA3B4">new AI tools, animation &amp; UI/UX.</text>
+  <!-- Mini 3D Icon -->
+  <g class="bob"><ellipse cx="382" cy="78" rx="34" ry="13" fill="none" stroke="#2DD4BF" stroke-width="1.5" stroke-dasharray="4 3" transform="rotate(-18 382 78)"/><polygon points="382,48 402,78 382,108 362,78" fill="rgba(255,122,47,0.14)" stroke="#FFB347" stroke-width="1.5" stroke-linejoin="round"/><polygon points="382,48 402,78 382,78" fill="#FF7A2F" fill-opacity="0.7"/><polygon points="382,48 362,78 382,78" fill="#FFB347" fill-opacity="0.85"/><polygon points="382,108 402,78 382,78" fill="#B84712" fill-opacity="0.7"/><circle class="orbit-dot" cx="414" cy="68" r="4" fill="#F472B6"/></g>
+</svg>

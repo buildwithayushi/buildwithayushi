@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 236" width="960" height="236" role="img" aria-label="Currently exploring path: Web Dev Builds, AI Tools and Vibe Coding, and Animation and UI/UX Design">
+  <defs>
+    <pattern id="expGrid" width="48" height="27.71" patternUnits="userSpaceOnUse"><path d="M24 0 L48 13.86 L24 27.71 L0 13.86 Z" fill="none" stroke="#22293A" stroke-width="0.7" stroke-opacity="0.55"/></pattern>
+    <linearGradient id="pathGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="50%" stop-color="#FF7A2F"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <style>
+      .march { animation: march 1.8s linear infinite; }
+      .pulse { transform-box: fill-box; transform-origin: center; animation: ringPulse 3s ease-out infinite; }
+      @keyframes march {
+        to { stroke-dashoffset: -28; }
+      }
+      @keyframes ringPulse {
+        0% { transform: scale(0.85); opacity: 0.7; }
+        100% { transform: scale(1.28); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {  * { animation: none !important; transition: none !important; }}
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="956" height="232" rx="22" fill="#0E1117" stroke="#2A3142" stroke-width="1.2"/>
+  <rect x="12" y="12" width="936" height="212" rx="16" fill="url(#expGrid)" opacity="0.6"/>
+
+  <!-- Header -->
+  <text x="48" y="46" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#2DD4BF">04 / CURRENTLY EXPLORING</text>
+  <text x="48" y="72" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" fill="#F4EFEA">Active Lab Path</text>
+
+  <!-- Curved Connecting Path -->
+  <path d="M 168 134 C 280 76, 368 188, 480 134 C 592 80, 680 184, 792 134" fill="none" stroke="#2A3142" stroke-width="8" stroke-linecap="round"/>
+  <path class="march" d="M 168 134 C 280 76, 368 188, 480 134 C 592 80, 680 184, 792 134" fill="none" stroke="url(#pathGrad)" stroke-width="3.2" stroke-dasharray="8 6" stroke-linecap="round"/>
+
+  <!-- Animated Travelling Molten Spark Orb -->
+  <circle r="11" fill="#FFB347" fill-opacity="0.28">
+    <animateMotion dur="6.8s" repeatCount="indefinite" path="M 168 134 C 280 76, 368 188, 480 134 C 592 80, 680 184, 792 134"/>
+  </circle>
+  <circle r="5" fill="#FFB347">
+    <animateMotion dur="6.8s" repeatCount="indefinite" path="M 168 134 C 280 76, 368 188, 480 134 C 592 80, 680 184, 792 134"/>
+  </circle>
+
+  <!-- 3 Floating Station Pads -->
+  <g><ellipse class="pulse" cx="168" cy="144" rx="40" ry="15" fill="none" stroke="#2DD4BF" stroke-width="1.6" style="animation-delay:0s"/><polygon points="123,127 168,153 168,164 123,138" fill="#2DD4BF" stroke="#2A3142" stroke-width="0.9" stroke-linejoin="round"/><polygon points="213,127 168,153 168,164 213,138" fill="#0F766E" stroke="#2A3142" stroke-width="0.9" stroke-linejoin="round"/><polygon points="168,101 213,127 168,153 123,127" fill="#202636" stroke="#2A3142" stroke-width="0.9" stroke-linejoin="round"/><text x="168" y="131" text-anchor="middle" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#2DD4BF">01</text><text x="168" y="182" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="800" fill="#F4EFEA">Web Dev Builds</text><text x="168" y="201" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9BA3B4">Shipping full projects</text></g>
+  <g><ellipse class="pulse" cx="480" cy="144" rx="40" ry="15" fill="none" stroke="#FF7A2F" stroke-width="1.6" style="animation-delay:1s"/><polygon points="435,127 480,153 480,164 435,138" fill="#FF7A2F" stroke="#2A3142" stroke-width="0.9" stroke-linejoin="round"/><polygon points="525,127 480,153 480,164 525,138" fill="#B84712" stroke="#2A3142" stroke-width="0.9" stroke-linejoin="round"/><polygon points="480,101 525,127 480,153 435,127" fill="#202636" stroke="#2A3142" stroke-width="0.9" stroke-linejoin="round"/><text x="480" y="131" text-anchor="middle" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#FF7A2F">02</text><text x="480" y="182" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="800" fill="#F4EFEA">AI &amp; Vibe Coding</text><text x="480" y="201" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9BA3B4">Prompting &amp; new AI tools</text></g>
+  <g><ellipse class="pulse" cx="792" cy="144" rx="40" ry="15" fill="none" stroke="#F472B6" stroke-width="1.6" style="animation-delay:2s"/><polygon points="747,127 792,153 792,164 747,138" fill="#F472B6" stroke="#2A3142" stroke-width="0.9" stroke-linejoin="round"/><polygon points="837,127 792,153 792,164 837,138" fill="#9D174D" stroke="#2A3142" stroke-width="0.9" stroke-linejoin="round"/><polygon points="792,101 837,127 792,153 747,127" fill="#202636" stroke="#2A3142" stroke-width="0.9" stroke-linejoin="round"/><text x="792" y="131" text-anchor="middle" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#F472B6">03</text><text x="792" y="182" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="800" fill="#F4EFEA">Animation &amp; UI/UX</text><text x="792" y="201" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9BA3B4">Motion &amp; visual design</text></g>
+</svg>

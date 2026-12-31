@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 116" width="460" height="116" role="img" aria-label="Scam-Shield — RISK CHECKER APP (HTML  ·  Live)">
+  <defs>
+    <style>
+      .bob { animation: bob 4.8s ease-in-out infinite; }
+      @keyframes bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      @media (prefers-reduced-motion: reduce) {  * { animation: none !important; transition: none !important; }}
+    </style>
+  </defs>
+  <rect x="6" y="7" width="448" height="104" rx="14" fill="#CCB8A8"/>
+  <rect x="2" y="2" width="448" height="104" rx="14" fill="#FFF8F2" stroke="#E2D6CC" stroke-width="1.2"/>
+  <rect x="2" y="20" width="5" height="68" rx="2.5" fill="#DB2777"/>
+  <text x="24" y="34" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" letter-spacing="1" fill="#DB2777">RISK CHECKER APP</text>
+  <text x="24" y="64" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" fill="#1E1B24">Scam-Shield</text>
+  <rect x="24" y="74" width="113.60000000000001" height="21" rx="10.5" fill="rgba(219,39,119,0.09)" stroke="#DB2777" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="80.80000000000001" y="88.5" text-anchor="middle" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#DB2777">HTML  ·  Live</text>
+  <g class="bob"><path d="M392 30 L416 40 L416 62 C416 76 404 86 392 92 C380 86 368 76 368 62 L368 40 Z" fill="rgba(219,39,119,0.09)" stroke="#DB2777" stroke-width="2.2" stroke-linejoin="round"/><path d="M392 30 L416 40 L416 62 C416 76 404 86 392 92 Z" fill="#DB2777" fill-opacity="0.28"/><path d="M383 60 L390 67 L403 52" fill="none" stroke="#0D9488" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

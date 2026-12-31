@@ -1,129 +1,249 @@
-<h1 align="center">Hi 👋, I'm Ayushi Tiwari</h1>
-<h3 align="center">Pursuing Btech from IIT BHU in Metallurgy</h3>
+<div align="center">
 
----
+<!-- 1. HERO -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Hi, I'm Ayushi — 3D creative lab featuring a floating isometric desk, laptop, design tools, crystal lattice cubes, and rotating titles: Web Developer, Graphic Designer, and Metallurgy at IIT BHU" src="./assets/hero-dark.svg" width="100%" />
+</picture>
 
-## 🚀 About Me
+<br/><br/>
 
-- 🔭I am Tech Enthusiastic and learning & exploring in this field
-- 💡 Currently I am working on Web developement and building projects  
-- 🌱 Learning about vibe-coding, prompt-engineering, new AI tools etc
-- ⚡Learning Figma, Animations & UI designing
-- ✨ Fun Fact I do Graphic Designing as part time hobby, I love creating visuals into Design
-- 📫 Reach me :aayushitiwari0503@gmail.com
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
 
----
-
-## 🛠 Tech & Tools I Use
-<p align="left">
-
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
-<img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
-<img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white"/>
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-<img src="https://camo.githubusercontent.com/b449f10e4a9af27bbe5db205b455a8f1a80d1c71f816b094bcf998c252627fec/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f632d2532333030353939432e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d63266c6f676f436f6c6f723d7768697465"/>
-<img src="https://camo.githubusercontent.com/4e39004843387226e83eaacfb24a8df02adb769152f2f7f3db1926cb04500f6d/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f68746d6c352d2532334533344632362e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d68746d6c35266c6f676f436f6c6f723d7768697465"/>
-<img src="https://camo.githubusercontent.com/dc050359857b187d9f7a075b1a03dccb9606b32b30f3178a1ba5973ac17d1c08/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6a6176617363726970742d2532333332333333302e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d6a617661736372697074266c6f676f436f6c6f723d253233463744463145"/>
-<img src="https://camo.githubusercontent.com/43de341c9b8b09764cc735349316e938d77a1da3751ae8bfaec066e3c3450bec/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f707974686f6e2d3336373041303f7374796c653d666f722d7468652d6261646765266c6f676f3d707974686f6e266c6f676f436f6c6f723d666664643534"/>
-<img src="https://camo.githubusercontent.com/52c0c5b386bea67caa17cd025153547675d5f81a38e621aed2ca77969e35d2f6/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6e65746c6966792d2532333030303030302e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d6e65746c696679266c6f676f436f6c6f723d23303043374237"/>
-<img src="https://camo.githubusercontent.com/ef2b7d0db96aa537dfc682bc36181a27a9152e23378bd002a4331e9e2b27da5b/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6e6f64652e6a732d3644413535463f7374796c653d666f722d7468652d6261646765266c6f676f3d6e6f64652e6a73266c6f676f436f6c6f723d7768697465"/>
-<img src="https://camo.githubusercontent.com/5a7e6a4ad1d04e550467970fd44069dba4ceb9b8d1c002faff25a19df5c4138a/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f43616e76612d2532333030433443432e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d43616e7661266c6f676f436f6c6f723d7768697465"/>
-<img src="https://camo.githubusercontent.com/43de341c9b8b09764cc735349316e938d77a1da3751ae8bfaec066e3c3450bec/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f707974686f6e2d3336373041303f7374796c653d666f722d7468652d6261646765266c6f676f3d707974686f6e266c6f676f436f6c6f723d666664643534"/>
-<img src="https://camo.githubusercontent.com/35125ba570e8bf0d00eb9a735d0c44d12f11c31b6b9760a77181b8d4ec8e192d/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f61646f62652d2532334646303030302e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d61646f6265266c6f676f436f6c6f723d7768697465"/>
-<img src="https://camo.githubusercontent.com/b325ec69f06722d65084d94f8a06e80f78d30fea39970b7975193f21413d01c5/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f41646f62652532304163726f6261742532305265616465722d4543314332342e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d41646f62652532304163726f626174253230526561646572266c6f676f436f6c6f723d7768697465"/>
-<img src="https://camo.githubusercontent.com/2a275112e1052b30bd1e95d5aafc9a820239907f9039e706ceb95e806037c31a/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f61646f6265253230696c6c7573747261746f722d2532334646394130302e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d61646f6265253230696c6c7573747261746f72266c6f676f436f6c6f723d7768697465"/>
-<img src="https://camo.githubusercontent.com/800bad6e848cfe326ea2f1606bc3e7ab04aff9c1008e73c48b39a34a156c7f92/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6769746875622d2532333132313031312e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d676974687562266c6f676f436f6c6f723d7768697465"/>
-<img src="https://camo.githubusercontent.com/53d16c6dd1fc65f6e240af01906adcec2cb9c8f7a0f4bc5232cf1d56a16633e8/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4e6f74696f6e2d2532333030303030302e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d6e6f74696f6e266c6f676f436f6c6f723d7768697465"/>
-<img src="https://camo.githubusercontent.com/097b0ede7b5bb4855566f31741b2b958108e7fd8c76d4217a77bf200e0c42bc3/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f506f7274666f6c696f2d2532333030303030302e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d66697265666f78266c6f676f436f6c6f723d23464637313339"/>
-
-
-</p>
-
----
-
-## 🌐 Socials
-<p align="left">
-  <a href="https://discord.com/users/ayushi359_20522">
-    <img alt="Disocrd" src="https://camo.githubusercontent.com/4dbb2a8a59abed60ea860c7acde988dc0a4f10106fdf7100680f6ddba2c099e9/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f446973636f72642d2532333732383944412e7376673f6c6f676f3d646973636f7264266c6f676f436f6c6f723d7768697465">
-  </a>
-  <a href="https://www.linkedin.com/in/ayushi-tiwari-928572370?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
-    <img alt="LinkedIn" src="https://camo.githubusercontent.com/bd67bf4d79a3a9f301799e4b5e995861815cbc375f48be946a45b10ff28fc54a/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c696e6b6564496e2d2532333030373742352e7376673f6c6f676f3d6c696e6b6564696e266c6f676f436f6c6f723d7768697465">
-  </a>
-  <a href="https://www.instagram.com/ayushitiwari_359?igsh=ZGJycHA1bmQ2dXRi"
-    <img alt="Instagram" src="https://camo.githubusercontent.com/fab4c0a432d53601d35066f35942016da2791ed411087bb5155dda7b6c8f8d77/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f496e7374616772616d2d2532334534343035462e7376673f6c6f676f3d496e7374616772616d266c6f676f436f6c6f723d7768697465">
-  </a>
-  <a href="mailto:aayushitiwari0503@gmail.com">
-    <img alt="Email" src="https://camo.githubusercontent.com/52a173d8eb1942dd9c9935c180ec74ddca5d4b1effc68328e75705d2d55aa451/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f456d61696c2d4431343833363f6c6f676f3d676d61696c266c6f676f436f6c6f723d7768697465">
-  </a>
-  <a href="https://x.com/AyushiTiwari359?t=i5INCskgCM9JXmxX3idOCg&s=09">
-    <img alt="Twitter" src="https://camo.githubusercontent.com/d81de1dc0947306ef2afbd0b221287e9f1c1224d7f6a21e68a0cf532942378e3/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f582d626c61636b2e7376673f6c6f676f3d58266c6f676f436f6c6f723d7768697465">
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=buildwithayushi&theme=react-dark&hide_border=true" />
-</p>
----
-
-## ✨Dev Quote
-<p align="left">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-</p>
-
----
-
-## 📊 Contribution Graph & Streak Stats
-<p align="left">
-  <img src="https://streak-stats.demolab.com/?user=buildwithayushi&theme=radical&hide_border=true" height="200px" />
-</p>
-
----
-
-## 📦 Top Contributed Repositories
-
-<div class="card">
-
-<div class="title">⭐ Top Contributed Repo</div>
+<!-- 2. ABOUT ME -->
+<h2>&#10022; About Me</h2>
 
 <table>
   <tr>
-    <td><b>Repository</b></td>
-    <td><b>Activity</b></td>
-  </tr>
-
-  <tr>
-    <td>
-      <img src="https://img.icons8.com/color/48/github.png" width="18"/>
-      Confluenia
+    <td align="center" width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/about-1-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/about-1-light.svg" />
+        <img alt="01 / IIT BHU: Metallurgy Student — Pursuing B.Tech in Metallurgical Engineering at IIT BHU, Varanasi." src="./assets/about-1-dark.svg" width="100%" />
+      </picture>
     </td>
-    <td>
-      <img src="https://img.shields.io/badge/Level-B-blue?style=for-the-badge"/>
-    </td>
-  </tr>
-
-  <tr>
-    <td>
-      <img src="https://img.icons8.com/color/48/github.png" width="18"/>
-      C Projects
-    </td>
-    <td>
-      <img src="https://img.shields.io/badge/Level-B-blue?style=for-the-badge"/>
+    <td align="center" width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/about-2-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/about-2-light.svg" />
+        <img alt="02 / Building: Web Dev Projects — Turning ideas into interactive web apps with clean, playful UI." src="./assets/about-2-dark.svg" width="100%" />
+      </picture>
     </td>
   </tr>
-
   <tr>
-    <td>
-      <img src="https://img.icons8.com/color/48/github.png" width="18"/>
-      Myntra Clone
+    <td align="center" width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/about-3-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/about-3-light.svg" />
+        <img alt="03 / Craft: AI, Code &amp; Motion — Vibe coding, prompt engineering, new AI tools, animation &amp; UI/UX." src="./assets/about-3-dark.svg" width="100%" />
+      </picture>
     </td>
-    <td>
-      <img src="https://img.shields.io/badge/Level-B-blue?style=for-the-badge"/>
+    <td align="center" width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/about-4-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/about-4-light.svg" />
+        <img alt="04 / Fun Fact: Part-Time Designer — Graphic design is my part-time hobby, turning visuals into art." src="./assets/about-4-dark.svg" width="100%" />
+      </picture>
     </td>
   </tr>
 </table>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
+<!-- 3. TOOLBOX -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/toolbox-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/toolbox-light.svg" />
+  <img alt="Tech and design toolbox as floating isometric blocks: C++, DSA, MERN Stack, Vibe Coding, Prompt Engineering, AI Tools, UI/UX Design, Canva, and Animation" src="./assets/toolbox-dark.svg" width="100%" />
+</picture>
+
+<br/><br/>
+
+<!-- 4. CURRENTLY EXPLORING -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/exploring-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/exploring-light.svg" />
+  <img alt="Currently exploring path: Web Dev Builds, AI and Vibe Coding, and Animation and UI/UX Design" src="./assets/exploring-dark.svg" width="100%" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
+<!-- 5. FEATURED PROJECTS -->
+<h2>&#9881;&#65039; Featured Projects</h2>
+
+<table>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://github.com/buildwithayushi/Punah">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/punah-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/punah-light.svg" />
+          <img alt="Punah — IIT BHU student-only second-hand marketplace (TypeScript)" src="./assets/projects/punah-dark.svg" width="100%" />
+        </picture>
+      </a>
+      <p align="left">
+        Student-only second-hand marketplace built for IIT (BHU), Varanasi — list, browse, reserve hostel essentials &amp; post buyer requests.
+      </p>
+      <p align="left">
+        <a href="https://github.com/buildwithayushi/Punah"><b>View Repo &#8594;</b></a>
+      </p>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://github.com/buildwithayushi/FollowThrough">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/followthrough-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/followthrough-light.svg" />
+          <img alt="FollowThrough — Internship application tracker (JavaScript)" src="./assets/projects/followthrough-dark.svg" width="100%" />
+        </picture>
+      </a>
+      <p align="left">
+        Internship-application tracker for students built with React, Express &amp; Supabase so no follow-up gets forgotten.
+      </p>
+      <p align="left">
+        <a href="https://github.com/buildwithayushi/FollowThrough"><b>View Repo &#8594;</b></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://github.com/buildwithayushi/Scam-Shield">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/scamshield-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/scamshield-light.svg" />
+          <img alt="Scam-Shield — Scam message risk checker web app (HTML, Live Demo)" src="./assets/projects/scamshield-dark.svg" width="100%" />
+        </picture>
+      </a>
+      <p align="left">
+        Checks suspicious SMS, WhatsApp, email &amp; call transcripts for scam risk with plain-language verdicts via an n8n workflow.
+      </p>
+      <p align="left">
+        <a href="https://github.com/buildwithayushi/Scam-Shield"><b>View Repo &#8594;</b></a> &nbsp;&#183;&nbsp;
+        <a href="https://scam-shield-psi-five.vercel.app"><b>Live Demo &#8599;</b></a>
+      </p>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://github.com/buildwithayushi/CycleSync">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/cyclesync-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/cyclesync-light.svg" />
+          <img alt="CycleSync — AI menstrual cycle tracker web app (TypeScript)" src="./assets/projects/cyclesync-dark.svg" width="100%" />
+        </picture>
+      </a>
+      <p align="left">
+        AI menstrual cycle tracker web app featuring diet suggestions, symptom checks &amp; a supportive community space.
+      </p>
+      <p align="left">
+        <a href="https://github.com/buildwithayushi/CycleSync"><b>View Repo &#8594;</b></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
+<!-- 6. GITHUB STATS & CONTRIBUTION SNAKE -->
+<h2>&#128293; Stats &amp; Activity</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=buildwithayushi&show_icons=true&hide_border=true&bg_color=0E1117&title_color=FF7A2F&icon_color=2DD4BF&text_color=F4EFEA&ring_color=FFB347" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=buildwithayushi&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=D9531E&icon_color=0D9488&text_color=1E1B24&ring_color=E88B1F" />
+    <img alt="Ayushi's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=buildwithayushi&show_icons=true&hide_border=true&bg_color=0E1117&title_color=FF7A2F&icon_color=2DD4BF&text_color=F4EFEA&ring_color=FFB347" height="170" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=buildwithayushi&hide_border=true&background=0E1117&ring=FF7A2F&fire=FFB347&currStreakLabel=2DD4BF&sideLabels=9BA3B4&currStreakNum=F4EFEA&sideNums=F4EFEA&dates=9BA3B4" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=buildwithayushi&hide_border=true&background=FFFFFF&ring=D9531E&fire=E88B1F&currStreakLabel=0D9488&sideLabels=5B5E6B&currStreakNum=1E1B24&sideNums=1E1B24&dates=5B5E6B" />
+    <img alt="Ayushi's GitHub Streak Stats" src="https://streak-stats.demolab.com?user=buildwithayushi&hide_border=true&background=0E1117&ring=FF7A2F&fire=FFB347&currStreakLabel=2DD4BF&sideLabels=9BA3B4&currStreakNum=F4EFEA&sideNums=F4EFEA&dates=9BA3B4" height="170" />
+  </picture>
+</p>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/buildwithayushi/buildwithayushi/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/buildwithayushi/buildwithayushi/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake eating Ayushi's GitHub contribution graph" src="https://raw.githubusercontent.com/buildwithayushi/buildwithayushi/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
+<!-- 7. LET'S CONNECT -->
+<h2>&#128640; Let&#39;s Connect</h2>
+
+<p align="center">
+  <a href="mailto:aayushitiwari0503@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/connect-email-light.svg" />
+      <img alt="Email Ayushi" src="./assets/connect-email-dark.svg" width="152" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/ayushi-tiwari-928572370">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/connect-linkedin-light.svg" />
+      <img alt="LinkedIn" src="./assets/connect-linkedin-dark.svg" width="152" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://x.com/AyushiTiwari359">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-x-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/connect-x-light.svg" />
+      <img alt="X / Twitter" src="./assets/connect-x-dark.svg" width="152" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/ayushitiwari_359">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-instagram-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/connect-instagram-light.svg" />
+      <img alt="Instagram" src="./assets/connect-instagram-dark.svg" width="152" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://discord.com/users/ayushi359_20522">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-discord-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/connect-discord-light.svg" />
+      <img alt="Discord" src="./assets/connect-discord-dark.svg" width="152" />
+    </picture>
+  </a>
+</p>
+
+<br/>
+
+<sub>Crafted in Ayushi&#39;s 3D creative lab &#183; code, design &amp; crystal lattices.</sub>
 
 </div>

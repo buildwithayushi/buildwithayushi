@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 156" width="460" height="156" role="img" aria-label="FUN FACT: Part-Time Designer — Graphic design is my part-time hobby — visuals turned into art.">
+  <defs>
+    <radialGradient id="cGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .bob { animation: bob 4.6s ease-in-out infinite 1.35s; }
+      @keyframes bob {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-5px); }
+      }
+      @media (prefers-reduced-motion: reduce) {  * { animation: none !important; transition: none !important; }}
+    </style>
+  </defs>
+  <!-- 3D Extruded Bottom/Right Thickness -->
+  <rect x="10" y="12" width="444" height="138" rx="16" fill="rgba(0,0,0,0.48)"/>
+  <rect x="8" y="9" width="444" height="138" rx="16" fill="#0A0D12"/>
+  <!-- Main Elevated 3D Card Face -->
+  <rect x="2" y="2" width="444" height="138" rx="16" fill="#181C26" stroke="#2A3142" stroke-width="1.2"/>
+  <!-- Top Accent Edge -->
+  <rect x="22" y="2" width="84" height="4" rx="2" fill="#F472B6"/>
+  <!-- Soft Icon Halo -->
+  <circle cx="382" cy="78" r="52" fill="url(#cGlow)"/>
+  <!-- Tag Pill -->
+  <rect x="24" y="22" width="102" height="22" rx="11" fill="rgba(244,114,182,0.13)" stroke="#F472B6" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="75" y="37" text-anchor="middle" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#F472B6">04 / FUN FACT</text>
+  <!-- Text -->
+  <text x="24" y="74" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" fill="#F4EFEA">Part-Time Designer</text>
+  <text x="24" y="99" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#9BA3B4">Graphic design is my part-time</text>
+  <text x="24" y="118" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#9BA3B4">hobby — visuals turned into art.</text>
+  <!-- Mini 3D Icon -->
+  <g class="bob"><rect x="358" y="54" width="32" height="44" rx="5" fill="#FF7A2F" transform="rotate(-16 374 76)" stroke="#0E1117" stroke-width="1.2"/><rect x="366" y="52" width="32" height="44" rx="5" fill="#2DD4BF" transform="rotate(-2 382 74)" stroke="#0E1117" stroke-width="1.2"/><rect x="374" y="54" width="32" height="44" rx="5" fill="#F472B6" transform="rotate(14 390 76)" stroke="#0E1117" stroke-width="1.2"/><circle cx="388" cy="67" r="4.5" fill="#0E1117" fill-opacity="0.8"/></g>
+</svg>
